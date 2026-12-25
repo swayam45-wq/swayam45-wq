@@ -31,13 +31,16 @@ VoltWise is a full-stack intelligent EV charging platform that tells you exactly
 
 ---
 
-### FTax (Wildhacks 2026)
-FTax is a modern, secure web application that helps F-1 international students at UIC determine their tax residency status and identify required IRS forms.
-**Residency Engine:** Built a rule-driven engine that automatically calculates tax residency status (Resident vs. Nonresident Alien) based on the Substantial Presence Test and F-1 exempt years using a user's travel history.
-**The Tech Stack:** Engineered a full-stack monorepo using Next.js (App Router), NestJS, PostgreSQL, and Prisma ORM, utilizing pnpm workspaces for shared types and configurations.
-**Security & Privacy:** Implemented AES-256-GCM encryption at rest for sensitive PII (like SSNs) and secured backend endpoints with JWT-based authentication featuring HTTP-only rotating refresh cookies.
-**Dynamic Configuration:** Abstracted IRS tax rules into version-controlled JSON configurations, enabling non-technical updates for new tax years without altering application code.
-🔗 [View on GitHub](https://github.com/swayam45-wq/Ftax)
+### 🛡️ ClaimGuard — Auto Repair Estimate Fraud Detection
+ClaimGuard is a full-stack ML system that detects auto repair estimate fraud for P&C insurers, modeled on CCC ONE and CIECA BMS standards.
+
+**Fraud Detection:** Uses XGBoost to flag inflated labor, marked-up parts, and phantom items (96.8% F1, 98.2% PR-AUC).
+
+**Explainability:** Uses SHAP to explain model predictions.
+
+**Tech Stack:** Python · FastAPI · XGBoost · SHAP · Next.js 14. Includes a sub-30ms FastAPI microservice and a dashboard with live analytics.
+
+🔗 [View on GitHub](https://github.com/swayam45-wq/ClaimGuard) · [Live Demo](https://claim-guard-kappa.vercel.app)
 
 ---
 

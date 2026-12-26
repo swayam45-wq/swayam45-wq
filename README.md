@@ -1,7 +1,22 @@
 ## Hi there, I'm Swayam Patel 👋
 
-Welcome to my GitHub profile!, I am a passionate developer, problem solver, and tech enthusiast always looking for the next challenge.
+I’m a computer science student at UIC. I build full-stack applications that help people make sense of data and check the evidence behind a result.
 
+## 🔎 Featured project · [FinLens](https://github.com/swayam45-wq/Rag) · RAG for financial filings
+
+[**Try the live demo**](https://finlens-filings.vercel.app/) · [Source code](https://github.com/swayam45-wq/Rag) · [Documentation](https://github.com/swayam45-wq/Rag/tree/main/docs) · [Evaluation results](https://github.com/swayam45-wq/Rag/blob/main/eval/results/phase-11.md)
+
+**How much did Microsoft pay for Activision Blizzard?** I built FinLens so you can find the $75.4 billion purchase price and check it yourself on [page 79 of Microsoft’s FY2024 filing](https://annualreport.stocklight.com/nasdaq/msft/241157360.pdf#page=79).
+
+The browser demo searches **1,587 pages across 15 annual reports** from Apple, Amazon, Alphabet, Microsoft and NVIDIA. The full local app generates answers with page-level citations and checks each claim against the original PDF.
+
+[![FinLens browser demo with a filing selector and suggested research questions](https://raw.githubusercontent.com/swayam45-wq/Rag/main/docs/browser-demo.png)](https://finlens-filings.vercel.app/)
+
+I tested eight search configurations on 30 questions. On the held-out set, hybrid search found a relevant page from every required filing for **5 of 10 questions**. Reranking raised that to **8 of 10**, but reduced coverage from 16 to 14 of 20 development questions. I kept reranking optional.
+
+**Built with** Python · FastAPI · Qdrant · BM25 · BGE embeddings · Ollama · Ragas
+
+---
 
 ## 📖 My Personal Story
 I am currently a Computer Science student at the University of Illinois at Chicago (UIC), holding a 3.9 cumulative GPA.My journey into tech is driven by a desire to build things where users directly interact with what I create.It is incredibly rewarding for me to see how logic and code translate into a real user experience, whether that is a web project or an application.
@@ -12,7 +27,7 @@ When I am not coding, I am balancing my academic schedule by working as a Softwa
 
 ---
 
-## 🚀 Latest Projects
+## 🚀 More Projects
 
 ### ⚡ VoltWise — AI-Powered EV Charging Optimizer
 VoltWise is a full-stack intelligent EV charging platform that tells you exactly when to charge your car, how much it'll cost, and how it'll affect your battery — using real optimization math and machine learning.
